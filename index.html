@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Mahasiswa Informatika</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+            padding: 32px 28px;
+        }
+        h1 {
+            color: #2d6cdf;
+            margin-bottom: 8px;
+            font-size: 2.2em;
+        }
+        h2 {
+            color: #444;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            font-size: 1.3em;
+            border-bottom: 2px solid #e0eafc;
+            padding-bottom: 4px;
+        }
+        ul {
+            padding-left: 18px;
+        }
+        .tag {
+            display: inline-block;
+            background: #2d6cdf;
+            color: #fff;
+            border-radius: 12px;
+            padding: 4px 12px;
+            margin: 2px 6px 2px 0;
+            font-size: 0.95em;
+        }
+        .org {
+            background: #f7b731;
+            color: #fff;
+        }
+        .cp {
+            background: #20bf6b;
+            color: #fff;
+        }
+        .desc {
+            color: #333;
+            margin-bottom: 18px;
+            font-size: 1.08em;
+        }
+        .footer {
+            text-align: center;
+            color: #888;
+            font-size: 0.95em;
+            margin-top: 32px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 18px 8px;
+            }
+            h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CV - Mahasiswa Informatika</h1>
+        <div class="desc" id="desc">
+            Saya adalah seorang mahasiswa Informatika yang aktif di bidang pengembangan web, dengan keahlian dalam <span class="tag">JavaScript</span> dan <span class="tag">PHP</span>. Saya memiliki pengalaman dalam mengembangkan berbagai proyek, termasuk pembuatan platform tur virtual untuk Museum Lampung dan sistem IoT untuk pendeteksi detak jantung. Selain itu, saya juga memiliki pengalaman organisasional yang kuat, seperti menjadi <span class="tag org">Wakil Ketua di PROTEK</span> dan memimpin divisi <span class="tag cp">Competitive Programming</span>. Saya memiliki minat dalam memperdalam pengetahuan saya dalam algoritma dan teknik pengambilan gambar, serta sedang mengembangkan keterampilan dalam desain antarmuka. Saya tertarik untuk mengembangkan karier saya di bidang pengembangan web dan teknologi informasi, serta berkontribusi dalam proyek-proyek inovatif di masa mendatang.
+        </div>
+        <h2>Keahlian</h2>
+        <ul>
+            <li>JavaScript, PHP</li>
+            <li>Pengembangan Web (Frontend & Backend)</li>
+            <li>IoT & Embedded System</li>
+            <li>Algoritma & Competitive Programming</li>
+            <li>Desain Antarmuka (UI/UX)</li>
+        </ul>
+        <h2>Pengalaman Proyek</h2>
+        <ul>
+            <li>Platform Tur Virtual Museum Lampung (Web, 2024)</li>
+            <li>Sistem IoT Pendeteksi Detak Jantung (2023)</li>
+        </ul>
+        <h2>Organisasi</h2>
+        <ul>
+            <li>Wakil Ketua PROTEK (2023-2024)</li>
+            <li>Kepala Divisi Competitive Programming</li>
+        </ul>
+        <h2>Minat & Pengembangan</h2>
+        <ul>
+            <li>Algoritma & Teknik Pengambilan Gambar</li>
+            <li>Desain Antarmuka</li>
+            <li>Pengembangan Web & Teknologi Informasi</li>
+        </ul>
+        <div class="footer">
+            &copy; 2025 Mahasiswa Informatika | Dibuat dengan JavaScript &amp; CSS
+        </div>
+    </div>
+    <script>
+        // Animasi fade-in saat halaman dibuka
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = 0;
+            container.style.transform = 'translateY(30px)';
+            setTimeout(() => {
+                container.style.transition = 'opacity 0.8s, transform 0.8s';
+                container.style.opacity = 1;
+                container.style.transform = 'translateY(0)';
+            }, 150);
+        });
+    </script>
+</body>
+</html>
